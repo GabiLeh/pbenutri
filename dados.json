@@ -1,0 +1,19 @@
+[
+    {"id": 1,
+    "data": "2025-01-20",
+    "paciente": "Emílio",
+    "peso": 60.7,
+    "altura": 1.56},
+
+    {"id": 2,
+    "data": "2025-10-06",
+    "paciente": "Denny",
+    "peso": 32,
+    "altura": 1.48},
+
+    {"id": 3,
+    "data": "2026-06-29",
+    "paciente": "Lana",
+    "peso": 102.60,
+    "altura": 1.70}
+]

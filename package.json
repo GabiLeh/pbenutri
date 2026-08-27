@@ -1,0 +1,17 @@
+{
+  "name": "pbenutri",
+  "version": "1.0.0",
+  "description": "",
+  "main": "servidor/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node servidor/server.js"
+  },
+  "keywords": [],
+  "author": "GabiLeh",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
