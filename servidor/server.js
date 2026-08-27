@@ -15,9 +15,9 @@ const novoPaciente = (req, res) => {
     }
 }
 
-const calcularIMC = () => {
+const calcularIMC = (req, res) => {
     pacientes.forEach(p => {
-        p.imc = p.peso / (p.altura * p.altura)
+        p.imc = (p.peso / (p.altura * p.altura)).toFixed(2)
     })
 }
 
@@ -27,6 +27,7 @@ const porta = 3000
 
 app.post("/", novoPaciente)
 app.get("/", mostrarPacientes)
+
 app.listen(porta, () => {
     console.log(`Paciente: http://127.0.0.1:5500/paciente/`)
     console.log(`Servidor: http://127.0.0.1:${porta}`)

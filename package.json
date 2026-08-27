@@ -13,5 +13,14 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GabiLeh/pbenutri.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GabiLeh/pbenutri/issues"
+  },
+  "homepage": "https://github.com/GabiLeh/pbenutri#readme"
 }
